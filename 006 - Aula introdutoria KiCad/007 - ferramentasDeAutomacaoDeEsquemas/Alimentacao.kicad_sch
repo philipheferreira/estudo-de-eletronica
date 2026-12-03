@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "4ebb53de-e394-4a8f-8808-0912b7da349d")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "+V"
+		(shape output)
+		(at 201.93 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22623a8d-edb2-45ea-8529-03126a714a96")
+	)
+	(hierarchical_label "-V"
+		(shape output)
+		(at 200.66 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48ad2f9e-8ef3-4fb1-a17c-59cd2dafd551")
+	)
+)
