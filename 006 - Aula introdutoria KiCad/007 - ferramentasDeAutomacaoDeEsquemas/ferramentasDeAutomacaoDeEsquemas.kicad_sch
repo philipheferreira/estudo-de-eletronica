@@ -2889,6 +2889,16 @@
 		)
 		(uuid "5850b5aa-5bb8-442a-bd3e-98fb8eb306c9")
 	)
+	(label "En2"
+		(at 121.92 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6499983a-a1ba-4990-aded-fa9c2b9b823e")
+	)
 	(label "B6"
 		(at 142.24 86.36 0)
 		(effects
@@ -2938,6 +2948,16 @@
 			(justify left bottom)
 		)
 		(uuid "9860ab37-0116-42c8-8cea-190f781bd754")
+	)
+	(label "En1"
+		(at 120.65 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98bfd248-bac3-4deb-9bc1-15c86e2c6a20")
 	)
 	(label "B7"
 		(at 184.15 85.09 0)

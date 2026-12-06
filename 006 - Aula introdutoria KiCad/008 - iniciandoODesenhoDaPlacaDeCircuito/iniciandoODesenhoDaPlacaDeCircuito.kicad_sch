@@ -2809,6 +2809,266 @@
 		)
 		(uuid "ff16197d-038b-4505-a17d-687de3751092")
 	)
+	(label "B2"
+		(at 133.35 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c72d92d-334b-4086-a938-c9349bab681c")
+	)
+	(label "B4"
+		(at 165.1 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2676c334-7745-40c9-b5ae-96115fedc5e5")
+	)
+	(label "B6"
+		(at 210.82 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3509e6a7-f168-4891-bddd-7d87a4351809")
+	)
+	(label "B7"
+		(at 210.82 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "365a61ee-bde0-445d-9197-12d8c9e35c21")
+	)
+	(label "B7"
+		(at 133.35 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a2ef6f7-6c7a-45b3-9d5e-aba68c73a756")
+	)
+	(label "En2"
+		(at 168.91 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b27c497-5d34-4f6c-9aa9-35978d603770")
+	)
+	(label "B1"
+		(at 210.82 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ddb2abd-53c1-44dd-8ce2-700e8a72c955")
+	)
+	(label "B4"
+		(at 133.35 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63721597-e260-4d03-a823-c1d2b08f34bf")
+	)
+	(label "B5"
+		(at 133.35 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64961657-fda8-43b8-840b-c40a9b78449b")
+	)
+	(label "En1"
+		(at 140.97 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "736af5e2-b5e5-4df2-ba1a-c930999a5720")
+	)
+	(label "B3"
+		(at 210.82 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8136e991-ef0c-4153-8e71-c49de7a62d01")
+	)
+	(label "B3"
+		(at 165.1 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81b8a1f5-7c38-4275-9e55-558d1d2d5c8d")
+	)
+	(label "B6"
+		(at 165.1 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82f5bc1b-ee7f-456a-bdea-82bd1039756c")
+	)
+	(label "B1"
+		(at 133.35 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8319e296-92a3-4d13-9b5d-30538776b5cf")
+	)
+	(label "B5"
+		(at 210.82 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84c8e74d-54a8-4fe9-91f8-9b02dabab317")
+	)
+	(label "B6"
+		(at 133.35 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8516e774-d183-48aa-9632-a824bb3a2fb5")
+	)
+	(label "B7"
+		(at 165.1 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85e770ca-20dd-43f6-9ba8-ea2086d0b44e")
+	)
+	(label "B3"
+		(at 133.35 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "911bc06f-5a77-4b27-ba78-dabdb9cd166b")
+	)
+	(label "B0"
+		(at 210.82 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "923f17b4-0aa2-4ab7-8697-da794160f57b")
+	)
+	(label "B4"
+		(at 210.82 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93e50766-5385-4ea4-a4dc-f34984d0fb63")
+	)
+	(label "B5"
+		(at 165.1 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3771c23-32c7-4b29-9905-8550bdce548e")
+	)
+	(label "B0"
+		(at 165.1 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a82a75a4-4c9e-44a2-a26c-0cc0d824f743")
+	)
+	(label "B0"
+		(at 133.35 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8333b7b-d2db-447b-862d-a5a7c31b2ee3")
+	)
+	(label "B2"
+		(at 210.82 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7a09342-ea4c-429f-8fcf-503fc965bcc3")
+	)
+	(label "B2"
+		(at 165.1 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6582ffb-5c07-4c22-b517-31f9ab77203e")
+	)
+	(label "B1"
+		(at 165.1 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa8bc770-c6c7-402e-89fa-ee6df65c1288")
+	)
 	(global_label "VCC"
 		(shape output)
 		(at 82.55 19.05 180)
